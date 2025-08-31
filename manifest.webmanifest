@@ -1,0 +1,13 @@
+{
+  "name": "Aura Assistant",
+  "short_name": "Aura",
+  "description": "Asistente en anillo 3D con recordatorios, alarmas, listas, tareas y notas.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#0a0f1a",
+  "theme_color": "#0a0f1a",
+  "icons": [
+    { "src": "assets/icons/Aura.jpeg", "sizes": "512x512", "type": "image/jpeg" }
+  ]
+}
